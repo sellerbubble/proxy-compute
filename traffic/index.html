@@ -1,0 +1,26 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>夜间车流 · Proxy Compute R5</title><link rel=stylesheet href=style.css>
+<header><div class=bar><b><em>///</em> Proxy Compute　<span>R5</span></b><nav><a href="#viewer">同步回放</a><a href="#matrix">预算扫描</a><a href="#joint">联合复验</a><a href="#results">数据</a></nav></div></header>
+<main>
+<div class=eyebrow>CODE WORLD MODEL 2.0　 /　 05　 ·　 NIGHT TRAFFIC</div>
+<h1>剪掉条件后，<br>车还会<em>开走</em>吗？</h1><p id=lead></p>
+<section id=viewer><div class=tools><div id=presets></div><button id=swap>⇄　交换</button></div>
+<div class=pair id=pair></div>
+<div class=controls><button id=play>播放</button><button id=prev>−1</button><button id=next>+1</button><input id=time type=range min=0 max=55 value=0><output id=frame>01 / 56</output><select id=speed><option value=".25">¼×</option><option value=".5" selected>½×</option><option value="1">1×</option></select></div>
+<p class=caption>上图为完整视频，黄框对应下方放大区域，青框标记两车起点。下图放大道路局部。折线统计两个起始窗口中亮像素总数，竖线对应当前帧。可暂停后使用左右方向键逐帧查看。</p>
+<details><summary>查看深度输入与筛选掩码</summary><div class=pair id=masks></div><p class=caption>亮色方块是保留的深度条件。拖动进度条可查看对应时间段的掩码。17 个潜变量时间位置按四个编码块近似映射到 56 帧。<a href="videos/cityProxy.mp4">打开输入视频 ↗</a></p></details>
+</section>
+<section id=matrix><div class=eyebrow>01　 /　 CONDITION ONLY</div><h2>同一条路，五档预算</h2><p id=finding></p>
+<div class=legend></div><div class=scroll id=grid></div>
+<p class=caption>起点覆盖统计前 6 个潜变量时间位置中，青框内 6 × 2 个网格被选中的总次数，最多 72 次。点击任一单元格与全量 A 对照。单项实验使用全量 VAE 和全量目标更新。单元格下方为每段视频的分段耗时之和。随机三行仅改变选区种子。</p>
+<details><summary>九种配置如何选取条件</summary><div id=recipes></div></details>
+</section>
+<section id=joint><div class=eyebrow>02　 /　 BALANCED</div><h2>恢复另外两项加速后</h2><p id=jointText></p><div id=jointGrid class=scroll></div><p class=caption>沿用 R4 的 448 × 256 全图加 1 个高清块，去噪第 2、3 步各更新 63 / 1008 个目标位置，其余两步全量更新。原 Balanced 的条件预算为 12.5%。25% 组只增加条件数量。</p></section>
+<section id=results><div class=eyebrow>03　 /　 MEASUREMENTS</div><h2>全部 58 条结果</h2>
+<div class=tools><select id=filter><option value="">全部配置</option><option value="single">单项筛选</option><option value="joint">联合加速</option></select><a href="R5.csv" download>逐条数据 CSV ↓</a></div>
+<div id=table class=scroll></div><p class=caption>点击表头排序，点击行切换视频。VBench 分数乘以 100。动态为二值判定。LPIPS 相对本轮全量 A，无法单独判定行驶方向。</p>
+<details open><summary>如何理解这些结果</summary>
+<p id=limits></p>
+<p>两辆车的判读结合局部关键帧和逐帧车灯变化。观察窗口为横向 388–575、纵向 495–524 像素，左右各半，统计 RGB 之和大于 590 的像素。灯光、遮挡或形变也能改变读数，所以折线只辅助定位。全量生成是行为参照，原始深度不足以确认每辆车的真实轨迹。</p>
+<p>输入取官方 Invoker-Render 夜间车流前 56 帧，1344 × 768，24 fps，生成种子 42，四步去噪。4 × A800 80GB，四卡编码、TP4 去噪、单卡解码。编码按相同输入复用本机型实测时间，选区开销计入去噪。总耗时不含模型加载、首帧和文本准备、写盘及评分。每种配置计时一次。原筛选 12.5% 首次调用含 2.34 秒选区开销，可能受冷启动影响。时间残差与轨迹方法使用整段深度，只适用于预先给定 Proxy 的场景。</p></details></section>
+<footer>Proxy Compute　 /　 R5　　 <a href="manifest.json">实验配置与校验值</a>　<a href=lights.csv>逐帧车灯数据</a>　 <a href="https://huggingface.co/spaces/inclusionAI/invoker-render">输入来源 ↗</a></footer>
+</main><script src=data.js></script><script src=app.js></script></html>

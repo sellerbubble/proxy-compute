@@ -1,0 +1,33 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Proxy Compute · 四步世界模型加速</title><link rel=stylesheet href=home.css>
+<header><div><a href="#top" class=brand><i></i>Proxy Compute</a><nav><a href="#demo">视频</a><a href="#method">方法</a><a href="#traffic">车流特例</a></nav></div></header>
+<main id=top>
+<div class=hero><span>CODE WORLD MODEL 2.0　 /　 INFERENCE</span>
+<h1>四步去噪，<em>再快一倍</em></h1>
+<p>利用 Proxy 中的运动信息，把计算留给变化的区域。</p></div>
+<section id=demo>
+<div id=scenes></div>
+<div class=stage>
+<div class="line tools"><div class=line><button id=full>全量</button><button id=proxy>Proxy 输入</button></div><b id=speed></b></div>
+<div class=pair><figure><video muted playsinline id=a></video><figcaption id=la></figcaption></figure><figure><video muted playsinline id=b></video><figcaption id=lb></figcaption></figure></div>
+<div class="line controls"><button id=play>暂停</button><button id=back>−1</button><input type=range id=seek min=0 max=55 value=0 aria-label="回放帧"><button id=next>+1</button><output id=pos></output><select id=rate aria-label="回放速度"><option>1×</option><option>0.5×</option><option>0.25×</option></select></div></div>
+</section>
+<div id=credit></div><section id=method>
+<span>01　 /　 METHOD</span>
+<h2>三个加速方向，各能快多少？</h2>
+<div class=cards>
+<article><canvas width=672 height=384 id=tile></canvas><div><h3>多分辨率 VAE</h3><p>低清编码全图，只补一块高清细节。</p><strong>1.14×</strong><p class="explain">深度视频里，天空、墙面等大块背景往往变化缓慢，物体轮廓和快速变化的局部更需要细节。我们先在 448 × 256 分辨率编码整幅画面，再把每个时间块划成六个空间区域，结合帧间变化与横向深度差，选出图中金框标记的一块。只对这块区域做高分辨率编码，把结果填回低清特征网格，并在边界混合。这样能保留全局布局，减少全图高清编码的开销。若多个小目标分散在不同区域，单个高清块可能顾此失彼。</p></div></article>
+<article><canvas width=672 height=384 id=cond></canvas><div><h3>条件 Token 筛选</h3><p>按运动和结构保留 12.5% 的条件。</p><strong>1.37×</strong><p class="explain">每个潜帧包含 42 × 24 个深度条件位置。全量去噪需要反复处理这 1,008 个位置，即使相邻位置描述的是同一片平坦背景。Balanced 保留 126 个位置，其中 63 个均匀分散在画面中，另外 63 个优先覆盖运动与结构边缘。图中的绿色方块标出实际保留的位置。模型仍使用原来的时空坐标、文字和首帧参考。条件序列缩短后，注意力计算随之减少，但远处小目标的深度变化可能弱到被筛掉。</p></div></article>
+<article><canvas width=672 height=384 id=local></canvas><div><h3>局部更新</h3><p>中间两步只重算 6.25% 的目标位置。</p><strong>1.14×</strong><p class="explain">首步对整幅画面去噪，同时缓存各层注意力和前馈网络的输出。第 2、3 步根据 Proxy 中的运动与边缘，优先刷新图中金色的 63 个目标位置，其他位置复用首步缓存。注意力仍能读取全图的键和值，因此更新中的局部可以参考周围环境。最后一步恢复全量计算，统一细节。这里节省的是中间两步的部分计算，四步采样都会执行。如果关键运动落在选区外，最后一步也可能无法完全恢复它。</p></div></article>
+</div>
+<div class="line map"><b id=mapname></b><input type=range min=1 max=17 value=6 id=latent aria-label="选区时间位置"><output id=lid></output></div><video hidden muted playsinline id=depth></video>
+<div id=joint><div><h3>三项联合 · Balanced</h3><small>原四例平均 · 56 帧分段计时，4 × A100</small></div><div><b>24.06 s → 11.71 s</b><strong>2.05×</strong></div></div>
+</section>
+<section id=traffic>
+<span>02　 /　 NIGHT TRAFFIC</span><h2>小目标的运动，容易被忽略</h2>
+<p>看左侧两辆车。同样保留 25% 条件，Motion Tube 保护整段运动经过的区域，让两辆车重新驶离。</p>
+<div class=stage><div id=road></div><div class="line controls"><button id=toggle>播放</button><button id=less>−1</button><input type=range id=pos5 min=0 max=55 value=0 aria-label="车流帧"><button id=more>+1</button><output id=count5></output></div></div>
+<div class="line refs"><small>单场景复验 · 4 × A800 · 半速回放</small><a href="traffic/index.html">查看车流分析 ↗</a></div>
+</section>
+<footer><b>Proxy Compute</b><a href=report.html>原四例完整结果</a><a href=round7.csv>新增四例 CSV ↓</a><a href="sources.html">素材与许可</a></footer>
+</main><script src=home-data.js></script><script src=home.js></script><script src=night.js></script></html>

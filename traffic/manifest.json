@@ -1,0 +1,473 @@
+{
+  "seed": 42,
+  "settings": {
+    "A": [
+      "A",
+      1008,
+      1008,
+      1008
+    ],
+    "Old126": [
+      "A",
+      126,
+      1008,
+      1008
+    ],
+    "Grid126": [
+      "A",
+      126,
+      1008,
+      1008
+    ],
+    "Rand1126": [
+      "A",
+      126,
+      1008,
+      1008
+    ],
+    "Rand2126": [
+      "A",
+      126,
+      1008,
+      1008
+    ],
+    "Rand3126": [
+      "A",
+      126,
+      1008,
+      1008
+    ],
+    "Rel126": [
+      "A",
+      126,
+      1008,
+      1008
+    ],
+    "Res126": [
+      "A",
+      126,
+      1008,
+      1008
+    ],
+    "Tube126": [
+      "A",
+      126,
+      1008,
+      1008
+    ],
+    "Box126": [
+      "A",
+      126,
+      1008,
+      1008
+    ],
+    "Old252": [
+      "A",
+      252,
+      1008,
+      1008
+    ],
+    "Grid252": [
+      "A",
+      252,
+      1008,
+      1008
+    ],
+    "Rand1252": [
+      "A",
+      252,
+      1008,
+      1008
+    ],
+    "Rand2252": [
+      "A",
+      252,
+      1008,
+      1008
+    ],
+    "Rand3252": [
+      "A",
+      252,
+      1008,
+      1008
+    ],
+    "Rel252": [
+      "A",
+      252,
+      1008,
+      1008
+    ],
+    "Res252": [
+      "A",
+      252,
+      1008,
+      1008
+    ],
+    "Tube252": [
+      "A",
+      252,
+      1008,
+      1008
+    ],
+    "Box252": [
+      "A",
+      252,
+      1008,
+      1008
+    ],
+    "Old378": [
+      "A",
+      378,
+      1008,
+      1008
+    ],
+    "Grid378": [
+      "A",
+      378,
+      1008,
+      1008
+    ],
+    "Rand1378": [
+      "A",
+      378,
+      1008,
+      1008
+    ],
+    "Rand2378": [
+      "A",
+      378,
+      1008,
+      1008
+    ],
+    "Rand3378": [
+      "A",
+      378,
+      1008,
+      1008
+    ],
+    "Rel378": [
+      "A",
+      378,
+      1008,
+      1008
+    ],
+    "Res378": [
+      "A",
+      378,
+      1008,
+      1008
+    ],
+    "Tube378": [
+      "A",
+      378,
+      1008,
+      1008
+    ],
+    "Box378": [
+      "A",
+      378,
+      1008,
+      1008
+    ],
+    "Old504": [
+      "A",
+      504,
+      1008,
+      1008
+    ],
+    "Grid504": [
+      "A",
+      504,
+      1008,
+      1008
+    ],
+    "Rand1504": [
+      "A",
+      504,
+      1008,
+      1008
+    ],
+    "Rand2504": [
+      "A",
+      504,
+      1008,
+      1008
+    ],
+    "Rand3504": [
+      "A",
+      504,
+      1008,
+      1008
+    ],
+    "Rel504": [
+      "A",
+      504,
+      1008,
+      1008
+    ],
+    "Res504": [
+      "A",
+      504,
+      1008,
+      1008
+    ],
+    "Tube504": [
+      "A",
+      504,
+      1008,
+      1008
+    ],
+    "Box504": [
+      "A",
+      504,
+      1008,
+      1008
+    ],
+    "Old756": [
+      "A",
+      756,
+      1008,
+      1008
+    ],
+    "Grid756": [
+      "A",
+      756,
+      1008,
+      1008
+    ],
+    "Rand1756": [
+      "A",
+      756,
+      1008,
+      1008
+    ],
+    "Rand2756": [
+      "A",
+      756,
+      1008,
+      1008
+    ],
+    "Rand3756": [
+      "A",
+      756,
+      1008,
+      1008
+    ],
+    "Rel756": [
+      "A",
+      756,
+      1008,
+      1008
+    ],
+    "Res756": [
+      "A",
+      756,
+      1008,
+      1008
+    ],
+    "Tube756": [
+      "A",
+      756,
+      1008,
+      1008
+    ],
+    "Box756": [
+      "A",
+      756,
+      1008,
+      1008
+    ],
+    "BOld126": [
+      "V3",
+      126,
+      63,
+      1008
+    ],
+    "BGrid126": [
+      "V3",
+      126,
+      63,
+      1008
+    ],
+    "BRel126": [
+      "V3",
+      126,
+      63,
+      1008
+    ],
+    "BRes126": [
+      "V3",
+      126,
+      63,
+      1008
+    ],
+    "BTube126": [
+      "V3",
+      126,
+      63,
+      1008
+    ],
+    "BBox126": [
+      "V3",
+      126,
+      63,
+      1008
+    ],
+    "BOld252": [
+      "V3",
+      252,
+      63,
+      1008
+    ],
+    "BGrid252": [
+      "V3",
+      252,
+      63,
+      1008
+    ],
+    "BRel252": [
+      "V3",
+      252,
+      63,
+      1008
+    ],
+    "BRes252": [
+      "V3",
+      252,
+      63,
+      1008
+    ],
+    "BTube252": [
+      "V3",
+      252,
+      63,
+      1008
+    ],
+    "BBox252": [
+      "V3",
+      252,
+      63,
+      1008
+    ]
+  },
+  "masks": {
+    "Old126": "f12afc58968d48729fc49f518dd0aef0806e185c86f6413c1ef44f02f8226960",
+    "Grid126": "ae3e8f2b52752857ac86508e6063e2fa7d4a3e7684745ce098bde61ebba1b520",
+    "Rand1126": "7da62046e5254a607d8b20ea4190bebdfa9ab10f843e8e9636f554a148850ece",
+    "Rand2126": "408f14f2f58328ed343c85d025de95cdb4ce5ac0cd085a9976a7ffe10dd64940",
+    "Rand3126": "f1e55c63b42422717269f8df19235159fc6901e6c38da4090f1e24b4f0178978",
+    "Rel126": "0c4d50314243ef1641b47aeccdbb30bfe364c2b37b27ccdc5064a4573f016227",
+    "Res126": "b365d4e7348ce4e03fb6ccebfeb27fd14d8b7f09e17e2c9f34379a541f56ef98",
+    "Tube126": "a126ab6f228a39b8df268d731e1fdcc9a6576e58c142294c2d025801f041fa62",
+    "Box126": "18a2f0c6f2a4c29286798e83320901826c6dbf66f3a0de5f092b3821590bf596",
+    "Old252": "1ac8540c1c680f068a82db1f0498735dc8c0e0c48dcc7be36c634b7ce4440a30",
+    "Grid252": "fd8465229e8e8141a40d01f5fd21414c75a13d16b220586d5d94aaf891bedc6d",
+    "Rand1252": "6618093e53d4a71d825c91bd91dcfefb1569ecc61def8df11b1bbc7238d959ac",
+    "Rand2252": "8d7b733b6b3de973e48fc7c218613c7a9a387b015c91e429006b1de903efd2df",
+    "Rand3252": "24b3bc83a85e128555c52510a92af25eb9c18b835c1eaf602eae34e8c7c4a6b1",
+    "Rel252": "4c27025eab4192ccf87eeaacf1d83ca4a95490262c2ce54e5f2ec2800a88c51e",
+    "Res252": "893b75fd31da82b11d7e2e5497e028b305f8a6690ba0b01164e0018250f897e8",
+    "Tube252": "b76e8df8e499d8784eb0de6ce51e58ae87b26a78ab25861e86c474f1fdc3d59f",
+    "Box252": "0c99eeaff93c4d2f9aa25fd0f13e1f1138ed65acda3d18e9ec435de8ba8e739e",
+    "Old378": "0d5e725babffba5963547d05592c047227aa6bf3b7e35665b9090ec28e7612fa",
+    "Grid378": "e6cc568a48ba78cc6bd86d8aa975c4ce5f7c45789353edae9e696ba60974e8a6",
+    "Rand1378": "52732b803f9129536b9a424668227cd3eb9c196644d2e8336171b496bed074c3",
+    "Rand2378": "efe75c5b91aeed5adb920407ada8aa1326ffc3c3181dfee91e432e78b11603db",
+    "Rand3378": "74ede1845687f3d1526642ec9c99e730c9bcfdaeefed222b240017752262d3fc",
+    "Rel378": "fadbb641022a34a3f4dc39cced2612e5f09171507ce2e3583ae01c1363c4711e",
+    "Res378": "6f9e3754e66b0de20899e1823d7883078cb44a612ef3df7d454587e4fd18808c",
+    "Tube378": "a452764a6b8e89659ae2ec8bbed9aec77b0907c7c1b9486dc84666ba0d556cc0",
+    "Box378": "8682b3212141c0a98e48effb54c6a7188f1b11cc7038d48b1281097068d3b238",
+    "Old504": "ea1ab3974f3114921f1b3a18a296b94dc1355edee23d7b14e529882fd69af28b",
+    "Grid504": "fb16ccb4776f13a9cd81bd33f010e5d253fa6f6c6de965ae13a4ce7e93f1b02c",
+    "Rand1504": "9689292210cb7056e89f87d0b90db3ce276feeba507d0b70f34524864540f5fd",
+    "Rand2504": "35263c8435c11d13c9aa63400cc2ad301aff35870538059468413ec2495af094",
+    "Rand3504": "ee681df89ae15806118e14a3324611ee23e65e2f4f72f783de5aab32ebd09a3f",
+    "Rel504": "8b5a15f8d25095d21c19860dfaf1b94115784c846afa8bb831a1afeb1d7e2904",
+    "Res504": "e8f021cee4658bd19a6f3fab1e176dde8d65e1eda5d61158fe0aa81b1ce6f123",
+    "Tube504": "478b3b4b20991cb42af702c095304f78c0c755d3079056810a3ef3e5389b6f99",
+    "Box504": "7af2c382c4b8df2ab9d0cedfad28e67576a8010f6fad7ce1a499adf4d8b00c71",
+    "Old756": "76e320ff96c6786cb9159f636e26c701c79a8980de06152ea916a2b3ef6b3bf8",
+    "Grid756": "28b47568fdaaca6b0d9d4852abf30b2dbd3820bb427ac492e1f5715052e1ae70",
+    "Rand1756": "552b689704d86e67217c0488e1c5c68578e382bf73e18a1641b0330b1f9f0c8b",
+    "Rand2756": "19164e220ee33e83bb9028165b4743abe3fff01bcc77f00d78f1b70ab0b2c910",
+    "Rand3756": "b2cde3375667d0fb9934da78092361ba3abeda99bbc749693aa0328b92b4833a",
+    "Rel756": "ddbe7c37b45fb060a8cfe5257825d885670dfaaef4ec498a0d25ed4c630c8d53",
+    "Res756": "496b3caff71f00c14c7d18c44f8aec7d5f8879959aa6c6c6c62ca094f1a56218",
+    "Tube756": "2a2809cf82ba49374d813b47a4a4c3b72761aecf9bc10298c98418e43fe68bef",
+    "Box756": "3e2faa17dbefa130350a53770d7ca2a3e1c3cf51657a47a449e309f477c7ed50",
+    "BOld126": "f12afc58968d48729fc49f518dd0aef0806e185c86f6413c1ef44f02f8226960",
+    "BGrid126": "ae3e8f2b52752857ac86508e6063e2fa7d4a3e7684745ce098bde61ebba1b520",
+    "BRel126": "0c4d50314243ef1641b47aeccdbb30bfe364c2b37b27ccdc5064a4573f016227",
+    "BRes126": "b365d4e7348ce4e03fb6ccebfeb27fd14d8b7f09e17e2c9f34379a541f56ef98",
+    "BTube126": "a126ab6f228a39b8df268d731e1fdcc9a6576e58c142294c2d025801f041fa62",
+    "BBox126": "18a2f0c6f2a4c29286798e83320901826c6dbf66f3a0de5f092b3821590bf596",
+    "BOld252": "1ac8540c1c680f068a82db1f0498735dc8c0e0c48dcc7be36c634b7ce4440a30",
+    "BGrid252": "fd8465229e8e8141a40d01f5fd21414c75a13d16b220586d5d94aaf891bedc6d",
+    "BRel252": "4c27025eab4192ccf87eeaacf1d83ca4a95490262c2ce54e5f2ec2800a88c51e",
+    "BRes252": "893b75fd31da82b11d7e2e5497e028b305f8a6690ba0b01164e0018250f897e8",
+    "BTube252": "b76e8df8e499d8784eb0de6ce51e58ae87b26a78ab25861e86c474f1fdc3d59f",
+    "BBox252": "0c99eeaff93c4d2f9aa25fd0f13e1f1138ed65acda3d18e9ec435de8ba8e739e"
+  },
+  "sha256": {
+    "cityA.mp4": "4343307f192087d0774accfbcafd43d4e0e96d8059c9b51a858acd686f2bd04d",
+    "cityOld126.mp4": "7b99b852e5a66a684eee55e080a02cc38180de75efae0a8f217079a53ece83a4",
+    "cityGrid126.mp4": "a986dbb64b6ecc49715543a6b8bdb6e5c574b17024aaf7d2d6ec7cc5d12027bd",
+    "cityRand1126.mp4": "f4ce43fb4fc6501628a3510ff194cc71640aeb4fb082aca892a8b5c730f3ed79",
+    "cityRand2126.mp4": "7373dd62a43438f4c016953afc95c082bac2a86201c635101b82a9cf6769b25c",
+    "cityRand3126.mp4": "87e0900a44f38df58ac44ba99e4f5c0ed934b2b513cb5b0dee216a4db12a6181",
+    "cityRel126.mp4": "05b40feec370709df25623d383af587e6e76bf96d042362459b2992064dd36a6",
+    "cityRes126.mp4": "cf9e3355bd27c219923a57a4929e2c9a06cb47d1344aa1f63b55cbddbef143ca",
+    "cityTube126.mp4": "263ee78deb1aa9ef54d32fe6eaa468095da7a51a97af2285c8f8e1129a7e8110",
+    "cityBox126.mp4": "21e07815d95eb9fdb1d50e94cbeeebf1b81f1ce4be40878b477b637f1fd3d5d6",
+    "cityOld252.mp4": "750c0c86e0d7ff52f581a27fa9fb40e0175006a32e1a892efa51601f7eb664d8",
+    "cityGrid252.mp4": "e93a47ba16a66a0843d87db64da30cd769e3e18daff2fbe9cb75f53224b46423",
+    "cityRand1252.mp4": "71c16be9883388a8c40530101fd36e007969cf1daf637cdc3cf29c2ca8ca1f72",
+    "cityRand2252.mp4": "ae08143dc73467b858395994e3b220661819c03a9c9d5d67c1bf7bfb280068ad",
+    "cityRand3252.mp4": "200862d9d435d88f8a0e3f44de872096811dc12f985e9e6480a59b1b7ae152b0",
+    "cityRel252.mp4": "dd6477ffed4aaf5035e6fb14f7eec72038c2eb4cc07a85237d7ad4fd353af22d",
+    "cityRes252.mp4": "ec4e56ada9a03f90f57e3436a673135526b5ef8fdb44df98dbde1b9eeaef8bea",
+    "cityTube252.mp4": "3c50628064a08c293306d518917c516083d5302d49071862ad1c9332e773d5e6",
+    "cityBox252.mp4": "27dc722c9423020e3938e785f739b5648e6d103f66f2a1ec4d0a45bd05e0c664",
+    "cityOld378.mp4": "019214079b26f391faf06195799e9ebfcccfda8895fc3764335747880458a7f0",
+    "cityGrid378.mp4": "9652cb810a60f5c309c17f02921c5e9344e66069d0ad904062072a9829fdcbb5",
+    "cityRand1378.mp4": "a74b0bb2611e7b5b4b1bf55e77ee9b92da26a81e2f6a679d4e7551bbeadb72a8",
+    "cityRand2378.mp4": "33eaabffd3f359cc4cc20cc6fe83c15c1b99603047985e07c40cef73052bc14e",
+    "cityRand3378.mp4": "549e24970c374e3a7d9a66b522d08aaaee3c77400c0387b94f0e625d367455ca",
+    "cityRel378.mp4": "474c6b98ff1cb8dcafdda3cf7ce1c91e26ec9fa05a6f4049ce3634fe17f1d3c6",
+    "cityRes378.mp4": "97ed1c3f7629d72272bd976d1c3369341d079612ae72380a1d532f1770df78c2",
+    "cityTube378.mp4": "28b6ff8894994cd4d6740ddbb8201f0efbae60ea056b05856fb971a4ba825a63",
+    "cityBox378.mp4": "38ac2aad0aaf3720caf0bccb2f19fc2367e9a06437ee5b52e8f20933d87e16a7",
+    "cityOld504.mp4": "14e49c35e9515f00f26490214f37ff97a3ec602849fce6a7214fdc11bed34166",
+    "cityGrid504.mp4": "84c2bbc579983c6460c44cfedc15abdb83edbc5d54404449ea57c348d7314f02",
+    "cityRand1504.mp4": "e8b1334aec288f2f2caf4bbd45876496fb89fa2669fdfbfbff48c2d794c828ad",
+    "cityRand2504.mp4": "a1f8fc43544b5d5d81f94629083a63c0ad6daa3b030f26908f807d723b5e2ef4",
+    "cityRand3504.mp4": "24a568c6c30d4cd23c859f520ccac62b189de8125d80c76b314ac879089d64b0",
+    "cityRel504.mp4": "2a49e034886cafcdc6f56ac5a1a7439a1709f8d066a77e48b11390c8275f9e67",
+    "cityRes504.mp4": "ce0a939e3d5b297b30665e07caf5b9dc44d2e3aafeb1b3001e0b81bef16b7ca3",
+    "cityTube504.mp4": "990ebc29038eb66b0eb113012ef19230241071cf211d3cc5ad3eec8e059102b9",
+    "cityBox504.mp4": "5e4d837bc91865965b2f7b909a084ced7976b00f19ea99726f5b056cada56592",
+    "cityOld756.mp4": "aee627e8856e9f93d1347c32c08b27295889b820ca80b4a8f8965047cecf2dd3",
+    "cityGrid756.mp4": "d5469cc147acb5ab2b97146142dddc0893fdacc962f3c3bb1708975d6fc04f45",
+    "cityRand1756.mp4": "bb2a652a1eac93cbcec62573cf25be26ca4bb110eb8bc67303930be3e8663dd4",
+    "cityRand2756.mp4": "978729584a133f55a6b3a1dc8512a4703879be360336a6fa505b2331904e55c4",
+    "cityRand3756.mp4": "9112e35ea7e8bd2811b55fb9eb1431015f94a444af12be102eb2ffa3c66237eb",
+    "cityRel756.mp4": "3664361f0cc921e3610d42f38cdd4e44f6871031f3e6eda3ae87d854585b9de6",
+    "cityRes756.mp4": "06dd9457c80b0cb96373132e277028d6a7823941ea3aa4e068cb1e764d8901eb",
+    "cityTube756.mp4": "3749a4cb5cc6fc672724bb80dd14e518046ebb0cc2ad4761b9cb214ccc963a37",
+    "cityBox756.mp4": "824df7059c0b817ceddfb6223f812cda37f31882b655383e4e841c80ac2f9a88",
+    "cityBOld126.mp4": "18313bce28083675ad2596919314d3386b22527c3d9272a235ad536eb4668e63",
+    "cityBGrid126.mp4": "9fdbd5b13880f8bcef37ee56651cee6ff66ad0be93af9f8ce05f59817c68bf7b",
+    "cityBRel126.mp4": "7d5e1d2127a53493578929ec720ba6d122d3a7744508288057214602d3a54e3a",
+    "cityBRes126.mp4": "b4fe31dfbc51408082a7805d52365988aab035bfd7882da55628d354d85e9294",
+    "cityBTube126.mp4": "467c94b243467a47e7c193ed858985803e5dc8fada8a22aba7d256c59151a0ff",
+    "cityBBox126.mp4": "01e849172434e4c726645d3ce50d3be2ecc807624ce93d6459f8dd3a3f6e8326",
+    "cityBOld252.mp4": "cb9d4d1ac3fc417f618d4d2003d07dbbe04273c98dabc3a3c3c454efca22ad42",
+    "cityBGrid252.mp4": "dec9334a3d588a84ec6f6c938522832672aeda5bb6c1b1c6e02fd7db290cbe64",
+    "cityBRel252.mp4": "0a3309b9c661a0b705274dcbc733cbc55135ee1cca5bc53c8e296b33b366594a",
+    "cityBRes252.mp4": "097716839ac3b2cf0727d6e9c55b23cf6c06a3d4bbbac28ba671cac25804c042",
+    "cityBTube252.mp4": "a7650f352a5bfc2ba4e3fb79a00faac3007dd6fcd2a85f5f53f51fc718f88c94",
+    "cityBBox252.mp4": "ebacf816168f4840fa43589c08f52e8bf07cf95f48782d33684fa4f89c0c0921",
+    "cityProxy.mp4": "178fdea70e15c71709e779bf270bcfa8d6f9310113f9b02a3beb37cf7a701023"
+  }
+}

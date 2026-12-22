@@ -1,0 +1,46 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proxy Compute · 四步世界模型的实测加速</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="r4.css">
+<header><div class="container top"><a class=logo href="#home"><i></i>Proxy Compute</a><nav><a href="#demo">视频</a><a href="#joint">联合加速</a><a href="#separate">单项消融</a><a href="#all">全部结果</a><a href="#traffic">车流特例</a></nav></div></header>
+<main id="home" class=container>
+<div class=intro><div class=tag>CODE WORLD MODEL 2.0　 /　 PROXY-GUIDED ACCELERATION</div>
+<h1>四步世界模型，<em>还能快多少？</em></h1>
+<p id=lead></p><div class=chips><a href="#joint">看加速与质量 ↓</a><a href="#all">23 组实测</a><a href="R3.html#method">选区方法图 ↗</a></div></div>
+<section class=stage id=demo><a id=cityBack hidden style="color:#abecbd" href="#traffic">夜间车流 · 返回特例分析 ↓</a>
+<div class="row tools"><div class=row id=scenes></div><div class=row><select id=ref aria-label="左侧对照"></select><span>vs</span><select id=method aria-label="右侧配置"></select></div></div>
+<div class=pair><figure><video id=a muted playsinline preload=auto></video><label id=la></label></figure><figure><video id=b muted playsinline preload=auto></video><label id=lb></label></figure></div>
+<div class="row controls"><button id=play>播放</button><button id=back aria-label="上一帧">−1</button><input id=seek aria-label="视频帧" type=range min=0 max=55 value=0><button id=next aria-label="下一帧">+1</button><span id=pos></span><select id=rate aria-label="播放速度"><option>1×</option><option>0.5×</option><option>0.25×</option></select></div>
+<div class="row below"><div id=quick class=row></div><small id=info></small></div></section>
+<div class=kpis id=kpis></div>
+<p class=caption>图 1　主展示为骑行、慢跑和列车。四例统计包含<a href="#traffic">夜间车流</a>，共 92 条 R4 视频，统一按 24 fps 回放。上图标签为当前案例耗时，下方数字为所选右侧方法的四例均值。切换左侧为深度输入，可直接核对运动与相机路径。</p>
+<section id=joint><div class=tag>01　 /　 COMBINED</div><h2>从完整计算到极限复用</h2><p id=jointNote></p>
+<div class=box><div class="row tools"><h3>56 帧的耗时构成</h3><div class=legend><i></i>编码 <i></i>DiT <i></i>解码</div></div><div id=bars></div></div>
+<p class=caption>图 2　四张 A100 80GB，先预热全量模型。速度按四例平均耗时之比计算，合计为三个阶段独立计时之和，不是在线延迟。点选横条可查看该配置。</p>
+<div class="targets box"><div class=row id=choices></div><div id=target></div><div id=steps></div><small>每步的横条表示重新计算的目标位置比例。0% 仍使用首步缓存并执行采样更新，条件和文本等位置可能仍有计算。</small></div>
+<h2>速度与画面变化</h2>
+<div class=box><div class="row tools"><h3>同一批输入，四例平均</h3><select id=metric aria-label="纵轴指标"></select></div><div id=plot></div><div class=row id=key></div><p class=caption id=plotnote></p></div>
+<p class=caption>图 3　横轴为相对全量 A 的加速比。圆点表示一次配置，点选即可回放。LPIPS 仅衡量与全量输出的差异，不能判定哪段更真实。没有真实目标视频或人工偏好分数。</p></section>
+<section id=separate><div class=tag>02　 /　 ABLATIONS</div><h2>分开看三个加速方向</h2><div class=three id=cards></div>
+<div id=detail class=box><div class="row tools"><div id=groups class=row></div><select id=scope aria-label="分项场景"></select></div><div class=scroll id=part></div><p id=hint></p></div>
+<p class=caption>表 1　各方向只改变对应阶段。V 系列先编码再插值；T 系列保留原时空坐标；L 系列在部分更新时保留完整 K/V。点击行可回放。<a href="R3.html#method">查看 R3 的真实掩码 ↗</a></p>
+<h2>同等计算预算，随机选择会怎样？</h2><p id=randomNote></p>
+<div class=box><div class=scroll id=pairs></div></div>
+<p class=caption>表 2　四例均值。差值为引导策略减随机策略。RV3 随机选高清块，RT3 随机选条件位置，RL4 随机选目标位置，RFast 与 Fast 均使用低清全图，随机化后两种选区。每例只有一套随机掩码。</p>
+</section>
+<section id=all><div class=tag>03　 /　 DATA</div><h2>23 组配置的完整结果</h2>
+<div class=box><div class="row tools"><select id=fullscope aria-label="完整结果场景"></select><a href="R4.csv" download>下载逐例与均值 CSV ↓</a></div><div id=matrix class=scroll></div></div>
+<p class=caption>表 3　VBench 各项乘以 100 展示，动态比例是判定存在明显运动的视频占比。平滑和抗闪烁可能偏好变化较少的画面。参考偏差相对本轮全量 A，运动区域由深度帧差选出。</p>
+<details><summary>输入、计时与证据边界</summary><p>官方 Invoker-Render Space 四段示例的前 56 帧，1344 × 768，seed 42。保留首帧外观参考与文本，使用四步 Euler 采样。T6 不传入深度条件，仍计入全量编码开销。R4 的空间锚点随预算调整，不等同于 R3 的每个选区。</p>
+<p>Proxy 按四个时间块并行编码，DiT 采用四卡张量并行，解码按单条视频单卡计时。相同编码配置复用同次计时，排除加载、首帧与文字预处理、写盘及评分。每个场景每配置一次，无显著性检验、VLM 或策略评价。</p></details>
+</section>
+<section id="traffic"><div class=tag>04　 /　 MOTION DETAIL　 ·　 R5</div>
+<h2>特例：当运动只占画面的一小块</h2>
+<p>看左侧路口的两辆车。原 Balanced 保留了夜景和灯光，却让车停在原地。下方固定另外两项加速，把条件预算统一到 25%，比较原选区与 Motion Tube。先看车什么时候离开，再看它们会不会重新出现。</p>
+<div class=night><div id=road></div>
+<div class="row controls"><button id=toggle>播放</button><button id=less>−1</button><input type=range id=pos5 min=0 max=55 value=0 aria-label="车流帧"><button id=more>+1</button><span id=count5>1 / 56</span></div></div>
+<p class=caption>图 4　同一段路口的局部放大，半速同步回放。R5 使用四张 A800，独立计时。这里的结果没有并入 R4 的四例均值。</p>
+<p>Motion Tube 利用整段深度视频中的运动残差，优先保留车辆经过的位置及其时空邻域。两辆车都驶离了起始区域，联合加速达到 1.91×。这一结果来自单场景、单生成种子。原选区的 VBench 成像分反而更高，单看画面清晰度会漏掉运动丢失。</p>
+<div class=chips><a href="traffic/index.html">深入查看 R5 的 58 条视频与掩码 ↗</a><button id=showCity>回看 R4 原 Balanced</button></div></section>
+<style>.night{background:#112c24;padding:18px;border-radius:20px;color:white}#road{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}#road canvas{display:block;width:100%;border-radius:9px;margin:8px 0}#road b{color:#abecbd;font-size:15px}#road small{color:#e0eae3}.night input{flex:1;min-width:65px;accent-color:#abecbd}.night .controls{margin:12px 0 0}#showCity{color:#095b45;background:#e5f2e8}#traffic{padding-bottom:40px}@media(max-width:790px){#road{grid-template-columns:1fr}#road canvas{max-height:130px;object-fit:contain}#road small{display:none}}</style>
+<footer><h3>Proxy Compute　/　R4 + R5</h3><div class=row><a href="R4.csv">实验数据</a><a href="R4.json">配置清单</a><a href="R3.html">R3 原报告</a><a href="https://huggingface.co/spaces/inclusionAI/invoker-render">输入来源 ↗</a><a href="https://github.com/inclusionAI/CodeWorldModel">模型代码 ↗</a></div></footer></main>
+<script src=measured.js></script><script src=notes.js></script><script src=r4.js></script><script src=traffic.js></script></html>
+
